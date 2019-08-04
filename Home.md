@@ -1,1 +1,2 @@
-Welcome to the devteam_2019II_mysupermarket-users-ms wiki!
+Ver la pagina de anuncios y asignaciones al lado derecho de esta pagina ----------------->
+
