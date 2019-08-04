@@ -5,7 +5,7 @@
 2. codigo classroom del curso
 p6fpjrl
 
-3. Video: Ya se hizo, pero no ha terminado de subir, esten pendientes.
+3. Video: https://www.youtube.com/watch?v=WAArz_WiTDY
 
 
 
